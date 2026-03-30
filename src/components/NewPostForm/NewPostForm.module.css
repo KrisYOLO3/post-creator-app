@@ -1,0 +1,64 @@
+#form{
+    padding: 25px 15px;
+    border-radius: 10px;
+    background-color: rgb(104, 77, 174) ;
+    width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position:absolute;
+    top: 10%;
+    left: 40%;
+}
+
+.name,
+.text{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.textarea,
+.input{
+    background-color: #b5a7d8; 
+    border-radius: 8px;
+    border: none;
+    margin-top: 15px;
+    outline: none;
+}
+
+
+.textarea{
+    width: 100%;  
+    height: 100px; 
+    padding: 10px;
+}
+
+.input{
+    width: 100%; 
+    height: 50px;   
+    padding: 5px 10px;
+}
+
+.btns{
+    display: flex;
+    justify-content: end;
+}
+
+.btn-submit,
+.btn-cancel{
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    color:aliceblue;
+}
+
+.btn-submit{
+    background-color: rgb(59, 24, 91);
+    border-radius: 8px;
+}
+
+.btn-cancel{
+    background-color: transparent;
+}
